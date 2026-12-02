@@ -77,3 +77,7 @@ li.parentheses { color: limegreen; }
 	letter-spacing: -0.075em;
 	margin-left:-0.075em;
 }
+/* links inside body text stay gray, overriding the ml-* colors */
+.bodytext a, .bodytext a span { color:gray; }
+.bodytext a, h3 a { text-decoration:none; border-bottom:1px solid rgba(128,128,128,.5); }
+.bodytext a:hover, h3 a:hover { border-bottom:none; }
